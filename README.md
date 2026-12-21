@@ -1,1 +1,6 @@
-# student-attendance-dashboard
+# 学员报名与出勤统计看板
+
+纯前端单文件看板，支持 CSV / Excel 导入、指标统计、未报名风险分级、本地备注保存。
+
+## 使用方式
+双击 `index.html` 在浏览器打开即可。
